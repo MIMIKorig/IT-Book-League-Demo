@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101a2b">
+  <title>IT Book League — читай. думай. создавай.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="noise"></div>
+  <header class="topbar">
+    <a class="brand" href="#home" aria-label="IT Book League — главная">
+      <span class="brand-mark"><span></span><span></span><span></span></span>
+      <span>IT<span class="brand-accent">BOOK</span><small>LEAGUE</small></span>
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Открыть меню">☰</button>
+    <nav id="mainNav">
+      <a href="#about">О проекте</a><a href="#format">Формат</a><a href="#stages">Этапы</a><a href="#bookcast">BookCast</a><a href="#faq">FAQ</a>
+    </nav>
+    <div class="header-actions">
+      <button class="btn btn-ghost" data-open="loginModal">Войти</button>
+      <button class="btn btn-lime" data-open="joinModal">Присоединиться <span>↗</span></button>
+    </div>
+  </header>
+
+  <main id="home">
+    <section class="hero wrap">
+      <div class="hero-copy">
+        <div class="eyebrow"><i></i> ЧИТАЮЩЕЕ IT-СООБЩЕСТВО</div>
+        <h1>Читай.<br><em>Думай.</em><br>Создавай.</h1>
+        <p class="hero-lead">Книга — это не финишная точка. Это стартовая площадка для идей, команд и новых цифровых историй.</p>
+        <div class="hero-buttons">
+          <button class="btn btn-lime btn-large" data-open="joinModal">Стать участником <span>↗</span></button>
+          <a class="btn btn-outline btn-large" href="#format">Как это работает <span>↓</span></a>
+        </div>
+        <div class="hero-meta"><div class="avatars"><b>IT</b><b>BK</b><b>+</b></div><span>Читай в своём темпе.<br><strong>Создавай вместе.</strong></span></div>
+      </div>
+      <div class="hero-art">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="book-glow"></div>
+        <div class="floating-tag tag-top">01 / READ</div>
+        <div class="book">
+          <div class="book-cover">
+            <div class="cover-grid"></div><div class="cover-label">THE<br><strong>NEXT<br>CHAPTER</strong></div>
+            <div class="cover-bottom">IDEAS INTO IMPACT <span>✳</span></div>
+          </div>
+          <div class="book-pages"></div>
+        </div>
+        <div class="floating-tag tag-bottom"><span class="pulse"></span> YOUR STORY STARTS HERE</div>
+        <div class="spark spark-a">✳</div><div class="spark spark-b">✦</div>
+      </div>
+      <div class="hero-bottom"><span>01 — 03</span><span class="line"></span><span>READING LEAGUE / 2026</span><span class="scroll-note">SCROLL TO EXPLORE ↓</span></div>
+    </section>
+
+    <section class="ticker" aria-label="Слоган"><div>READ TO THINK <b>✳</b> THINK TO CREATE <b>✳</b> CREATE TO INSPIRE <b>✳</b> READ TO THINK <b>✳</b> THINK TO CREATE <b>✳</b></div></section>
+
+    <section class="section wrap" id="about">
+      <div class="section-kicker">01 / ИДЕЯ ПРОЕКТА</div>
+      <div class="about-grid">
+        <h2>Не просто<br>прочитать книгу.<br><em>Прожить её.</em></h2>
+        <div class="about-text"><p class="big-copy">IT Book League — командный и индивидуальный читательский челлендж, где прочитанное превращается в знания, обсуждения и собственный медиапродукт.</p><p>Участники проходят читательский маршрут, проверяют понимание книги и создают BookCast — короткий авторский аудиовизуальный рассказ о прочитанном.</p><div class="mini-stats"><div><strong>21<span>день</span></strong><small>читательский этап</small></div><div><strong>2<span>формата</span></strong><small>Solo и Pair</small></div><div><strong>1<span>идея</span></strong><small>которую хочется обсудить</small></div></div></div>
+      </div>
+    </section>
+
+    <section class="dark-section" id="format">
+      <div class="wrap section">
+        <div class="section-kicker light">02 / ФОРМАТ УЧАСТИЯ</div>
+        <div class="section-heading"><h2>Выбирай свой<br><em>режим игры.</em></h2><p>Один маршрут — два способа пройти его. Выбирай тот, который подходит тебе.</p></div>
+        <div class="format-cards">
+          <article class="format-card solo"><div class="card-top"><span>01</span><span class="pill">ИНДИВИДУАЛЬНО</span></div><div class="format-icon">◉</div><h3>Solo</h3><p>Твой темп, твои заметки, твой BookCast. Самостоятельное прохождение всех этапов.</p><ul><li>Личный читательский маршрут</li><li>Индивидуальный результат</li><li>Экспертная оценка BookCast</li></ul><button class="text-link" data-open="joinModal">Выбрать Solo <span>↗</span></button></article>
+          <article class="format-card pair"><div class="card-top"><span>02</span><span class="pill lime-pill">ВМЕСТЕ</span></div><div class="format-icon">◎</div><h3>Pair</h3><p>Обсуждайте идеи, делитесь открытиями и создавайте общий медиапродукт.</p><ul><li>Командное чтение и обсуждение</li><li>Совместный BookCast</li><li>Распределение ролей в паре</li></ul><button class="text-link" data-open="joinModal">Выбрать Pair <span>↗</span></button></article>
+        </div>
+        <p class="note-line"><span>i</span> Правила формирования пар и отдельные условия участия уточняются в регламенте сезона.</p>
+      </div>
+    </section>
+
+    <section class="section wrap" id="stages">
+      <div class="section-kicker">03 / МАРШРУТ УЧАСТНИКА</div>
+      <div class="section-heading"><h2>Три шага.<br><em>Одна большая история.</em></h2><p>Постепенно переходи от чтения к осмыслению и собственному творческому результату.</p></div>
+      <div class="timeline">
+        <article class="stage active"><div class="stage-number">01</div><div class="stage-main"><div class="stage-label">ДНИ 01–21 <span class="status status-live">ОСНОВНОЙ ЭТАП</span></div><h3>READING</h3><p>Читай выбранную книгу, фиксируй мысли и собирай идеи для будущего проекта.</p></div><div class="stage-side"><div class="stage-symbol">▤</div><span>21 DAY<br>CHALLENGE</span></div></article>
+        <article class="stage"><div class="stage-number">02</div><div class="stage-main"><div class="stage-label">ДНИ 22–23 <span class="status">ПРОВЕРКА ЗНАНИЙ</span></div><h3>KNOWLEDGE CHECK</h3><p>Проверь, насколько глубоко ты понял содержание, идеи и детали книги.</p></div><div class="stage-side"><div class="stage-symbol">⌁</div><span>25 QUESTIONS<br>30 MINUTES</span></div></article>
+        <article class="stage"><div class="stage-number">03</div><div class="stage-main"><div class="stage-label">ДНИ 24–35 <span class="status status-dev">ТВОРЧЕСКИЙ ЭТАП</span></div><h3>BOOKCAST</h3><p>Создай короткий аудиовизуальный материал: поделись главным инсайтом и своим взглядом на книгу.</p></div><div class="stage-side"><div class="stage-symbol">▷</div><span>MAKE IT<br>YOUR STORY</span></div></article>
+      </div>
+      <div class="score-strip"><div><span>40%</span><small>KNOWLEDGE CHECK</small></div><div class="score-bar"><i></i></div><div><span>60%</span><small>BOOKCAST</small></div><p>Итоговый результат складывается из проверки знаний и оценки творческой работы.</p></div>
+    </section>
+
+    <section class="bookcast-section" id="bookcast">
+      <div class="wrap bookcast-grid">
+        <div><div class="section-kicker light">04 / ТВОРЧЕСКАЯ ЛАБОРАТОРИЯ</div><h2>Твоя книга.<br><em>Твой голос.</em></h2><p>BookCast — авторский аудиовизуальный формат, в котором участник раскрывает идею книги через собственную интерпретацию.</p><button class="btn btn-lime" data-open="bookcastModal">Что такое BookCast? <span>↗</span></button></div>
+        <div class="cast-visual"><div class="sound-bars"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><div class="play-disc"><span>▶</span></div><div class="cast-caption">YOUR VOICE / YOUR POINT OF VIEW</div><div class="cast-index">BC—001</div></div>
+      </div>
+    </section>
+
+    <section class="section wrap" id="faq">
+      <div class="section-kicker">05 / FAQ</div><div class="faq-grid"><h2>Есть<br>вопросы?<br><em>Разберёмся.</em></h2><div class="faq-list">
+        <details><summary>Кто может участвовать?<span>+</span></summary><p>Демо-версия ориентирована на студентов IT-направлений. Возрастные и организационные условия будут закреплены в официальном регламенте сезона.</p></details>
+        <details><summary>Можно участвовать одному?<span>+</span></summary><p>Да. Предусмотрены два формата: Solo и Pair. Подробные правила командного участия уточняются.</p></details>
+        <details><summary>Где взять книгу?<span>+</span></summary><p>Платформа не размещает файлы книг. Участник использует легально доступный экземпляр или электронную версию.</p></details>
+        <details><summary>Как оценивается результат?<span>+</span></summary><p>В концепции проекта итоговая оценка состоит из Knowledge Check (40%) и BookCast (60%). Детальные критерии будут опубликованы отдельно.</p></details>
+        <details><summary>Это уже полноценная платформа?<span>+</span></summary><p>Нет. Сейчас это демонстрационный сайт: регистрация, личный кабинет, тестирование и загрузка работ здесь не подключены.</p></details>
+      </div></div>
+    </section>
+
+    <section class="cta wrap"><div class="cta-box"><div class="cta-orb">✳</div><div class="section-kicker">ТВОЯ СЛЕДУЮЩАЯ ГЛАВА</div><h2>Истории меняют<br><em>тех, кто их читает.</em></h2><p>Сделай первый шаг в IT Book League.</p><button class="btn btn-dark btn-large" data-open="joinModal">Присоединиться <span>↗</span></button><div class="cta-foot">READ / THINK / CREATE <span>IT BOOK LEAGUE © 2026</span></div></div></section>
+  </main>
+
+  <footer class="footer wrap"><a class="brand" href="#home"><span class="brand-mark"><span></span><span></span><span></span></span><span>IT<span class="brand-accent">BOOK</span><small>LEAGUE</small></span></a><p>Демонстрационный интерфейс проекта.<br>Не является действующей системой регистрации.</p><a href="#home">НАВЕРХ ↑</a></footer>
+
+  <div class="modal-backdrop" id="joinModal" role="dialog" aria-modal="true" aria-labelledby="joinTitle">
+    <div class="modal"><button class="modal-close" aria-label="Закрыть">×</button><div class="section-kicker">JOIN THE LEAGUE</div><h2 id="joinTitle">Начни свою<br><em>историю.</em></h2><p>Оставь тестовую заявку — данные никуда не отправляются.</p><form id="joinForm"><label>Имя<input name="name" required placeholder="Как к тебе обращаться?"></label><label>Email<input name="email" type="email" required placeholder="name@example.com"></label><label>Формат участия<select name="format"><option value="Solo">Solo — индивидуально</option><option value="Pair">Pair — в паре</option><option value="Пока не решил">Пока не решил</option></select></label><button class="btn btn-lime btn-large full" type="submit">Отправить демо-заявку ↗</button><div class="form-message" id="formMessage" role="status"></div></form><small class="modal-disclaimer">ДЕМО: форма работает локально в браузере и не передаёт персональные данные.</small></div>
+  </div>
+  <div class="modal-backdrop" id="loginModal" role="dialog" aria-modal="true" aria-labelledby="loginTitle"><div class="modal modal-small"><button class="modal-close" aria-label="Закрыть">×</button><div class="section-kicker">MEMBER AREA</div><h2 id="loginTitle">Личный<br><em>кабинет.</em></h2><p>Авторизация пока находится в разработке. В демо-версии аккаунты не создаются.</p><button class="btn btn-lime full" data-close>Понятно</button></div></div>
+  <div class="modal-backdrop" id="bookcastModal" role="dialog" aria-modal="true" aria-labelledby="castTitle"><div class="modal modal-small"><button class="modal-close" aria-label="Закрыть">×</button><div class="section-kicker">BOOKCAST / CONCEPT</div><h2 id="castTitle">Книга становится<br><em>твоим контентом.</em></h2><p>BookCast — короткая авторская работа по мотивам прочитанной книги. Формат, длительность, требования к публикации и критерии оценки будут уточняться в документации сезона.</p><button class="btn btn-lime full" data-close>Понял, звучит интересно</button></div></div>
+  <script src="script.js"></script>
+</body>
+</html>
